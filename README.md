@@ -1,6 +1,5 @@
 ### Hi 👋 I'm André Medeiros
 ##
-- 🔭 I’m currently working on Software and Electrical Engineering.
 - 📫 How to reach me: andre.esmedeiros@gmail.com
 
 ## My Stats
